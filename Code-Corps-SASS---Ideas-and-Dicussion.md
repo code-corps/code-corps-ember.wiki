@@ -1,12 +1,44 @@
-# Code Corps SASS
-
 This discussion is related to and goes beyond what's described on issues [#672](https://github.com/code-corps/code-corps-ember/issues/672) and [#698](https://github.com/code-corps/code-corps-ember/issues/698).
 
-I'd like that by the end of the [CSS Refactoring Milestone](https://github.com/code-corps/code-corps-ember/milestone/3) we achieve not only the decoupling of styles and presentation, proper BEM naming of classes and semantic HTML but also a rearranged folder structure for /app/styles following [the 7-1 pattern](https://sass-guidelin.es/#the-7-1-pattern) (or as close as we can get to it), more on this below. All of this while making the most out of SASS's built-in features.
+I'd like that by the end of the [CSS Refactoring Milestone](https://github.com/code-corps/code-corps-ember/milestone/3) we achieve not only the decoupling of styles and presentation, proper BEM naming of classes and semantic HTML but also a rearranged folder structure for /app/styles, more on this below. All of this while making the most out of SASS's built-in features.
 
 ### 1. Topics Covered
 
 #### 1.1 Architecture
+
+The main idea here is to reorganize our /app/styles folder structure to follow the [the 7-1 pattern](https://sass-guidelin.es/#the-7-1-pattern) (or as close as we can get to it). With this new approach the folder structure would look something like this:
+
+    |- styles/
+    |-|- abstracts/
+    |-|-|- _functions.scss
+    |-|-|- _mixins.scss
+    |-|-|- _variables.scss
+    |-|- base/
+    |-|-|- _base.scss (standard styles for HTML elements)
+    |-|-|- _fonts.scss
+    |-|-|- _helpers.scss (e.g. .clearfix, .container, etc.)
+    |-|-|- _typography.scss
+    |-|- components/
+    |-|-|- categories-list.scss
+    |-|-|- category-item.scss
+    |-|-|- ...
+    |-|- layout/
+    |-|-|- _footer.scss
+    |-|-|- _header.scss
+    |-|-|- ...
+    |-|- templates/
+    |-|-|- about.scss
+    |-|-|- home.scss
+    |-|-|- projects.scss
+    |-|-|- team.scss
+    |-|-|- ...
+    |-|- themes/
+    |-|-|- code-corps/
+    |-|-|-|- code-corps.scss
+    |-|-|-|- another-project.scss
+    |-|-|-|- ...
+    |-|app.scss
+    |-|main.scss
 
 ##### 1.1.1 References
 
