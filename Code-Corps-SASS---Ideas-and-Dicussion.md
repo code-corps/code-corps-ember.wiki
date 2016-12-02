@@ -35,7 +35,8 @@ The main idea here is to reorganize our /app/styles folder structure to follow t
     |-|- themes/
     |-|-|- code-corps/
     |-|-|-|- code-corps.scss
-    |-|-|-|- another-project.scss
+    |-|-|- another-theme/
+    |-|-|-|- another-theme.scss
     |-|-|-|- ...
     |-|app.scss
     |-|main.scss
