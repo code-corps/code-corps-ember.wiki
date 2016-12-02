@@ -1,4 +1,3 @@
-#
 # Code Corps SASS
 
 This discussion is related to and goes beyond what's described on issues [#672](https://github.com/code-corps/code-corps-ember/issues/672) and [#698](https://github.com/code-corps/code-corps-ember/issues/698).
@@ -9,58 +8,71 @@ I'd like that by the end of the [CSS Refactoring Milestone](https://github.com/c
 
 #### 1.1 Architecture
 
+##### 1.1.1 References
+
+* [A Vision for Our Sass](http://alistapart.com/article/a-vision-for-our-sass)
+* [Meaningful CSS: Style Like You Mean It](http://alistapart.com/article/meaningful-css-style-like-you-mean-it)
+* [Sass Boilerplate](https://github.com/HugoGiraudel/sass-boilerplate)
+
 #### 1.2 Typography
+
+##### 1.2.1 References
+
+* [Neat](http://neat.bourbon.io/)
+* [Sassline](https://sassline.com/)
 
 #### 1.3 Color Palettes
 
+##### 1.3.1 References
+
+* [Dealing with Color Schemes in Sass](https://www.sitepoint.com/dealing-color-schemes-sass/)
+* [Using Sass to Build Color Palettes](https://www.sitepoint.com/using-sass-build-color-palettes/)
+
 #### 1.4 Themes
+
+##### 1.4.1 References
 
 #### 1.5 Media Queries
 
+##### 1.5.1 References
+
+* [Breakpoint](http://breakpoint-sass.com/)
+
 #### 1.6 Guidelines and Documentation
+
+##### 1.6.1 References
+
+* [SassDoc](http://sassdoc.com/)
+* [Sass Guidelines](https://sass-guidelin.es/)
+* [stylelint](http://stylelint.io/)
+* [EditorConfig](http://editorconfig.org/)
+* [Atom EditorConfig](https://github.com/sindresorhus/atom-editorconfig)
+* [Bourbon](http://bourbon.io/docs/)
+* [When to use @extend; when to use a mixin](http://csswizardry.com/2014/11/when-to-use-extend-when-to-use-a-mixin/)
+* [Sass Placeholders](https://www.sitepoint.com/sass-reference/placeholders/)
+* [Dealing with Constants in Sass](https://www.sitepoint.com/dealing-constants-sass/)
+* [Using Sass Maps](https://www.sitepoint.com/using-sass-maps/)
+* [Understanding Sass Lists](http://hugogiraudel.com/2013/07/15/understanding-sass-lists/)
+* [Magic Number in CSS](https://css-tricks.com/magic-numbers-in-css/)
+* [All You Ever Need to Know About Sass Interpolation](https://webdesign.tutsplus.com/tutorials/all-you-ever-need-to-know-about-sass-interpolation--cms-21375)
 
 #### 1.7 Style Guide
 
+##### 1.7.1 References
 
-***
+* [SC5 Style Guide Generator](http://styleguide.sc5.io/)
+* [Style-guide the smaller things](http://varya.me/en/posts/sc5-styleguide-for-smallers/)
 
 ### 2. Exploratory
 
 #### 2.1 CSS Modules
 
-### 2.1.1 References
+##### 2.1.1 References
+
+* [CSS Modules](https://github.com/css-modules/css-modules)
 
 #### 2.2 Shadow DOM
 
-### 2.2.1 References
+##### 2.2.1 References
 
-***
-
-### 3. References
-
-* [Sass Guidelines](https://sass-guidelin.es/)
-* [Sass Boilerplate](https://github.com/HugoGiraudel/sass-boilerplate)
-* [When to use @extend; when to use a mixin](http://csswizardry.com/2014/11/when-to-use-extend-when-to-use-a-mixin/)
-* [Sassline](https://sassline.com/)
-* http://breakpoint-sass.com/
-* http://neat.bourbon.io/
-* http://stylelint.io/
-* https://www.sitepoint.com/using-sass-build-color-palettes/
-* https://www.sitepoint.com/sass-reference/placeholders/
-http://sassdoc.com/
-https://www.sitepoint.com/dealing-color-schemes-sass/
-https://www.sitepoint.com/dealing-constants-sass/
-https://www.sitepoint.com/using-sass-maps/
-http://hugogiraudel.com/2013/07/15/understanding-sass-lists/
-https://css-tricks.com/magic-numbers-in-css/
-http://varya.me/en/posts/sc5-styleguide-for-smallers/
-https://github.com/stylelint/stylelint
-https://webdesign.tutsplus.com/tutorials/all-you-ever-need-to-know-about-sass-interpolation--cms-21375
-https://github.com/sindresorhus/atom-editorconfig
-https://developers.google.com/web/fundamentals/getting-started/primers/shadowdom
-https://github.com/css-modules/css-modules
-http://bourbon.io/docs/
-http://alistapart.com/article/a-vision-for-our-sass
-http://alistapart.com/article/meaningful-css-style-like-you-mean-it
-http://codepen.io/KatieK2/pen/tejhz/
-https://github.com/SC5/sc5-styleguide
+* [Shadow DOM v1: Self-Contained Web Components](https://developers.google.com/web/fundamentals/getting-started/primers/shadowdom)
