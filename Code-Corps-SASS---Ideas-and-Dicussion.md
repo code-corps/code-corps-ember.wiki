@@ -8,44 +8,44 @@ I'd like that by the end of the [CSS Refactoring Milestone](https://github.com/c
 
 The main idea here is to reorganize our `/app/styles` folder structure to follow the [the 7-1 pattern](https://sass-guidelin.es/#the-7-1-pattern) (or as close as we can get to it). With this new approach the folder structure would look something like this:
 
-    |- styles/
-    |-|- abstracts/
-    |-|-|- _functions.scss
-    |-|-|- _mixins.scss
-    |-|-|- _variables.scss
-    |-|- base/
-    |-|-|- _base.scss (standard styles for HTML elements)
-    |-|-|- _fonts.scss
-    |-|-|- _helpers.scss (e.g. .clearfix, .container, etc.)
-    |-|-|- _typography.scss
-    |-|- components/
-    |-|-|- categories-list.scss
-    |-|-|- category-item.scss
-    |-|-|- ...
-    |-|- layout/
-    |-|-|- _footer.scss
-    |-|-|- _header.scss
-    |-|-|- ...
-    |-|- templates/
-    |-|-|- about.scss
-    |-|-|- home.scss
-    |-|-|- projects.scss
-    |-|-|- team.scss
-    |-|-|- ...
-    |-|- themes/
-    |-|-|- code-corps/
-    |-|-|-|- code-corps.scss
-    |-|-|- another-theme/
-    |-|-|-|- another-theme.scss
-    |-|-|-|- ...
-    |-|app.scss
-    |-|main.scss
+    |-- styles/
+    |--|-- abstracts/
+    |--|--|-- _functions.scss
+    |--|--|-- _mixins.scss
+    |--|--|-- _variables.scss
+    |--|-- base/
+    |--|--|-- _base.scss (standard styles for HTML elements)
+    |--|--|-- _fonts.scss
+    |--|--|-- _helpers.scss (e.g. .clearfix, .container, etc.)
+    |--|--|-- _typography.scss
+    |--|-- components/
+    |--|--|-- categories-list.scss
+    |--|--|-- category-item.scss
+    |--|--|-- ...
+    |--|-- layout/
+    |--|--|-- _footer.scss
+    |--|--|-- _header.scss
+    |--|--|-- ...
+    |--|-- templates/
+    |--|--|-- about.scss
+    |--|--|-- home.scss
+    |--|--|-- projects.scss
+    |--|--|-- team.scss
+    |--|--|-- ...
+    |--|-- themes/
+    |--|--|-- code-corps/
+    |--|--|--|-- code-corps.scss
+    |--|--|-- another-theme/
+    |--|--|--|-- another-theme.scss
+    |--|--|-- ...
+    |--|-- app.scss
+    |--|-- main.scss
 
 ##### 1.1.1 References
 
+* [Sass Boilerplate](https://github.com/HugoGiraudel/sass-boilerplate)
 * [A Vision for Our Sass](http://alistapart.com/article/a-vision-for-our-sass)
 * [Meaningful CSS: Style Like You Mean It](http://alistapart.com/article/meaningful-css-style-like-you-mean-it)
-* [Sass Boilerplate](https://github.com/HugoGiraudel/sass-boilerplate)
 
 #### 1.2 Typography
 
@@ -75,14 +75,18 @@ The main idea here is to reorganize our `/app/styles` folder structure to follow
 
 ##### 1.5.1 References
 
+* [Google Resizer](http://material.io/resizer/)
+* [CSS Element Queries](http://marcj.github.io/css-element-queries/)
 * [Breakpoint](http://breakpoint-sass.com/)
+* [There's no Breakpoint](https://seesparkbox.com/foundry/there_is_no_breakpoint)
 
 #### 1.6 Guidelines and Documentation
 
 ##### 1.6.1 References
 
-* [SassDoc](http://sassdoc.com/)
+* [CSS Guidelines](http://cssguidelin.es/)
 * [Sass Guidelines](https://sass-guidelin.es/)
+* [SassDoc](http://sassdoc.com/)
 * [stylelint](http://stylelint.io/)
 * [EditorConfig](http://editorconfig.org/)
 * [Atom EditorConfig](https://github.com/sindresorhus/atom-editorconfig)
@@ -104,14 +108,9 @@ The main idea here is to reorganize our `/app/styles` folder structure to follow
 
 ### 2. Exploratory
 
-#### 2.1 CSS Modules
+#### 2.1 CSS Modules, Shadow DOM & Web Components
 
 ##### 2.1.1 References
 
 * [CSS Modules](https://github.com/css-modules/css-modules)
-
-#### 2.2 Shadow DOM
-
-##### 2.2.1 References
-
 * [Shadow DOM v1: Self-Contained Web Components](https://developers.google.com/web/fundamentals/getting-started/primers/shadowdom)
