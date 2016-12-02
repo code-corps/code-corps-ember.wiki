@@ -2,7 +2,7 @@
 
 This discussion is related to and goes beyond what's described on issues [#672](https://github.com/code-corps/code-corps-ember/issues/672) and [#698](https://github.com/code-corps/code-corps-ember/issues/698).
 
-I'd like that by the end of the [CSS Refactoring Milestone](https://github.com/code-corps/code-corps-ember/milestone/3) we achieve not only the decoupling of styles and presentation, proper BEM naming of classes and semantic HTML but also a rearranged folder structure for /app/styles following the 7-1 pattern (or as close as we can get to it), more on this below. All of this while making the most out of SASS's built-in features.
+I'd like that by the end of the [CSS Refactoring Milestone](https://github.com/code-corps/code-corps-ember/milestone/3) we achieve not only the decoupling of styles and presentation, proper BEM naming of classes and semantic HTML but also a rearranged folder structure for /app/styles following [the 7-1 pattern](https://sass-guidelin.es/#the-7-1-pattern) (or as close as we can get to it), more on this below. All of this while making the most out of SASS's built-in features.
 
 ### 1. Topics Covered
 
