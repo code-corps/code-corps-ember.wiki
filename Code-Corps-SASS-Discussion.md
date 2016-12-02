@@ -32,6 +32,12 @@ I'd like that by the end of the [CSS Refactoring Milestone](https://github.com/c
 
 ##### 1.4.1 References
 
+* [How to Use Sass to Build One Project With Multiple Themes](https://webdesign.tutsplus.com/tutorials/how-to-use-sass-to-build-one-project-with-multiple-themes--cms-22104)
+* [Themed Styles with Sass](https://seesparkbox.com/foundry/themed_styles_with_sass)
+* [Sass Theming with Configuration Files](https://www.sitepoint.com/sass-theming-withconfiguration-files/)
+* [https://www.sitepoint.com/sass-theming-neverending-story/](https://www.sitepoint.com/sass-theming-neverending-story/)
+* [Efficient theming with Sass](http://mikefowler.me/2012/08/14/efficient-theming-with-sass/)
+
 #### 1.5 Media Queries
 
 ##### 1.5.1 References
